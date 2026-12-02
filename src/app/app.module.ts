@@ -5,7 +5,8 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 
 // Correct imports
-import { 
+import {
+  GoogleSigninButtonModule,
   SocialLoginModule, 
   SocialAuthServiceConfig,
   GoogleLoginProvider 
@@ -17,7 +18,8 @@ import {
     BrowserModule,
     AppRoutingModule,
     HttpClientModule,
-    SocialLoginModule
+    SocialLoginModule,
+    GoogleSigninButtonModule
   ],
   providers: [
     {
